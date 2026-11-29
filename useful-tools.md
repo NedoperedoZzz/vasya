@@ -61,6 +61,11 @@ https://people.sber.ru/platform/people-activities/events/9e303cfd-363d-4b92-83a5
 - **Ссылка:** https://convertio.co/ru/
 - **Комментарий:** Convertio, конвертировать что угодно в какой угодно формат
 
+### Сборник иконок
+
+- **Ссылка:** https://www.runeicons.com/
+- **Комментарий:** Rune Icons, куча иконок на любой вкус
+
 ### Навигатор по кампусу
 
 - **Ссылка:** https://navigator-nvk.vercel.app/
