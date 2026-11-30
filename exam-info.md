@@ -15,4 +15,4 @@
 
 ## ИТиС
 
-[Ссылка на лекции по понедельникам](https://urfu.ktalk.ru/qm6sxfke8rg5)
+[Ссылка на лекции по понедельникам](https://urfu.ktalk.ru/n5ict6r41nm3)
