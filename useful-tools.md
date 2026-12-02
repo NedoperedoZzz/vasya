@@ -82,6 +82,10 @@ https://people.sber.ru/platform/people-activities/events/9e303cfd-363d-4b92-83a5
 - **Ссылка:** https://nfsmwo.com/
 - **Комментарий:** Need for Speed Most Wanted в браузере
 
+### GTA SA
+- **Ссылка:** https://teozeng.dev/web-gta/
+- **Комментарий:** Grand Theft Auto San Andreas в браузере
+
 ### FideoLab
 - **Ссылка:** https://fideolab.com
 - **Комментарий:** Фристайл
