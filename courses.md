@@ -62,7 +62,7 @@
 
 ### ДМ
 
-- **Ссылка:** https://elearn.urfu.ru/course/view.php?id=8861
+- **Ссылка:** https://elearn.urfu.ru/course/view.php?id=6146
 - **Тематика:** Учебный курс Белоусова по дискретной математике
 - **Платформа:** Elearn
 - **Язык:** русский
