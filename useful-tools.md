@@ -33,6 +33,13 @@ https://people.sber.ru/platform/people-activities/events/9e303cfd-363d-4b92-83a5
 - **Язык:** английский
 - **Комментарий:** работает установка пакетов, python и прочее
 
+### RouterAI
+
+- **Ссылка:** https://routerai.ru/
+- **Тематика:** российский OpenRouter
+- **Язык:** русский
+- **Комментарий:** OpenAI-совместимый API с оплатой в рублях без VPN
+
 ## Команда
 
 ### Yandex Boards
