@@ -86,6 +86,10 @@ https://people.sber.ru/platform/people-activities/events/9e303cfd-363d-4b92-83a5
 - **Ссылка:** https://teozeng.dev/web-gta/
 - **Комментарий:** Grand Theft Auto San Andreas в браузере
 
+### FlatOut2
+- **Ссылка:** https://fo2derby.ru/
+- **Комментарий:** Flat Out 2 в браузере
+
 ### FideoLab
 - **Ссылка:** https://fideolab.com
 - **Комментарий:** Фристайл
