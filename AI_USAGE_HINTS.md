@@ -23,3 +23,5 @@ https://magerko.github.io/ai-guide/ru/start/ - бесплатный гайд п�
 https://github.com/guillaumemeyer/watermarks-remover - удаляет невидимые распознаваемые вотерки в текстах нейронок, чтобы антиплагиат не распознал 
 
 https://github.com/h4ckf0r0day/obscura - браузер на раст с поддержкой агентов для работы с ним
+
+https://github.com/GoogleChrome/modern-web-guidance - устанавливаемая прога чтобы кодекс писал современный фронтенд
