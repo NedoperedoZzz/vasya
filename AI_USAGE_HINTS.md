@@ -25,3 +25,5 @@ https://github.com/guillaumemeyer/watermarks-remover - удаляет невид
 https://github.com/h4ckf0r0day/obscura - браузер на раст с поддержкой агентов для работы с ним
 
 https://github.com/GoogleChrome/modern-web-guidance - устанавливаемая прога чтобы кодекс писал современный фронтенд
+
+https://github.com/huawei-csl/MACaQ - технология, ускоряющая генерацию токенов моделями в два раза
