@@ -28,4 +28,4 @@ https://github.com/GoogleChrome/modern-web-guidance - устанавливаем
 
 https://github.com/huawei-csl/MACaQ - технология, ускоряющая генерацию токенов моделями в два раза
 
-https://t.me/SyndykStore_bot?start=chatgpt - продавец акков недоступных нейронок, апишек, лимитов, цены приемлемые, но оплата в USDT
+https://t.me/SyndykStore_bot?start=chatgpt - продавец акков недоступных нейронок, апишек, лимитов, цены приемлемые, оплата в USDT или картой РФ через СБП
