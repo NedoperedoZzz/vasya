@@ -31,3 +31,5 @@ https://github.com/huawei-csl/MACaQ - технология, ускоряющая
 https://t.me/SyndykStore_bot?start=chatgpt - продавец акков недоступных нейронок, апишек, лимитов, цены приемлемые, оплата в USDT или картой РФ через СБП
 
 https://github.com/affaan-m/ecc - набор готовых инструкций, агентов и команд для разработки с Claude Code (на Codex есть плагин)
+
+[LLMs_catalog.md](LLMs_catalog.md) - каталог локалок с функцией подбора под спеки
