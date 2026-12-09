@@ -33,3 +33,5 @@ https://t.me/SyndykStore_bot?start=chatgpt - продавец акков нед�
 https://github.com/affaan-m/ecc - набор готовых инструкций, агентов и команд для разработки с Claude Code (на Codex есть плагин)
 
 [LLMs_catalog.md](LLMs_catalog.md) - каталог локалок с функцией подбора под спеки
+
+квантование для сжатия весов нейронок, чтоб умещались на видеопамяти
