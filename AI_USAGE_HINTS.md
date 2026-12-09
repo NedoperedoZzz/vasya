@@ -19,3 +19,5 @@ https://vldtech.si/offers/
 https://github.com/Koimsurai/Arke/releases/latest - удобный проводник
 
 https://magerko.github.io/ai-guide/ru/start/ - бесплатный гайд по ии
+
+https://github.com/guillaumemeyer/watermarks-remover - удаляет невидимые распознаваемые вотерки в текстах нейронок, чтобы антиплагиат не распознал 
