@@ -27,3 +27,5 @@ https://github.com/h4ckf0r0day/obscura - браузер на раст с под�
 https://github.com/GoogleChrome/modern-web-guidance - устанавливаемая прога чтобы кодекс писал современный фронтенд
 
 https://github.com/huawei-csl/MACaQ - технология, ускоряющая генерацию токенов моделями в два раза
+
+https://t.me/SyndykStore_bot?start=chatgpt - продавец акков недоступных нейронок, апишек, лимитов, цены приемлемые, но оплата в USDT
