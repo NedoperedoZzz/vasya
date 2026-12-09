@@ -21,3 +21,5 @@ https://github.com/Koimsurai/Arke/releases/latest - удобный провод�
 https://magerko.github.io/ai-guide/ru/start/ - бесплатный гайд по ии
 
 https://github.com/guillaumemeyer/watermarks-remover - удаляет невидимые распознаваемые вотерки в текстах нейронок, чтобы антиплагиат не распознал 
+
+https://github.com/h4ckf0r0day/obscura - браузер на раст с поддержкой агентов для работы с ним
