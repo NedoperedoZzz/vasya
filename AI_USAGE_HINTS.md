@@ -29,3 +29,5 @@ https://github.com/GoogleChrome/modern-web-guidance - устанавливаем
 https://github.com/huawei-csl/MACaQ - технология, ускоряющая генерацию токенов моделями в два раза
 
 https://t.me/SyndykStore_bot?start=chatgpt - продавец акков недоступных нейронок, апишек, лимитов, цены приемлемые, оплата в USDT или картой РФ через СБП
+
+https://github.com/affaan-m/ecc - набор готовых инструкций, агентов и команд для разработки с Claude Code (на Codex есть плагин)
