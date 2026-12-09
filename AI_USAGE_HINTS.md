@@ -17,3 +17,5 @@ LMstudio вместо олламы, если через оламу квен ра
 https://vldtech.si/offers/
 
 https://github.com/Koimsurai/Arke/releases/latest - удобный проводник
+
+https://magerko.github.io/ai-guide/ru/start/ - бесплатный гайд по ии
