@@ -14,6 +14,7 @@ Codex или Claude Code (нужно подтверждение номера т�
 - OpenClaw
 - LMstudio
 ## Заметки
+- [Репо с кучей разных API (не нейронки, просто утилиты)](https://github.com/public-apis/public-apis)
 - [Сделать API для любого сервиса, чтобы агент к нему обращался и получал .json](https://github.com/goodnight000/api-anything)
 - [Настоящий кладезь всей известной нейрохалявы и полезных сервисов в одно место](https://vldtech.si/offers/)
 - [Бесплатный гайд по ИИ для нулей](https://magerko.github.io/ai-guide/ru/start/)
