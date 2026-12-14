@@ -14,6 +14,7 @@ Codex или Claude Code (нужно подтверждение номера т�
 - OpenClaw
 - LMstudio
 ## Заметки
+- [Render, фри хост сайтов (только VPN, вход на сайт тоже через VPN)](https://render.com)
 - [Подбор локалки по железу](https://github.com/AlexsJones/llmfit)
 - [Репо с кучей разных API (не нейронки, просто утилиты)](https://github.com/public-apis/public-apis)
 - [Сделать API для любого сервиса, чтобы агент к нему обращался и получал .json](https://github.com/goodnight000/api-anything)
