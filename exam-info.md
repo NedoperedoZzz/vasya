@@ -8,6 +8,8 @@
 
 # АДиИИ
 
+[Ссылка на записи практик Солодушкина с решением задач из блокнота](https://bbb.urfu.ru/rooms/hzr-us0-fv5-ihc/join)
+
 ## Репозиторий Ронкина
 - **Ссылка:** https://github.com/MVRonkin/BasicDataAnalysisCourse/tree/main
 - **Тематика:** Репозиторий лектора
