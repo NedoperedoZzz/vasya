@@ -15,6 +15,34 @@
 - **Язык:** русский
 - **Комментарий:** Git-репо лектора по предмету, базовый курс анализа данных, в Jupyter блокнотах по NumPy, Pandas, MatPlotLib и SKLearn находятся теория и задачи, которые обязательны для подготовки к годовому ассессменту (экзамену) по итогам курса.
 
+### Math и Numpy для Python
+- **Ссылка:** https://education.yandex.ru/handbook/python/article/moduli-math-i-numpy#kak-ustroeny-massivy-v-i-chem-oni-otlichayutsya-ot-obychnyh-spiskov
+- **Тематика:** Модули Math и Numpy
+- **Платформа:** Yandex
+- **Язык:** русский
+- **Комментарий:** обучающая статья по модулям python
+
+### Pandas для Python
+- **Ссылка:** https://pandas.pydata.org/docs/user_guide
+- **Тематика:** Модуль Pandas
+- **Платформа:** Pandas
+- **Язык:** английский
+- **Комментарий:** Полная документация Pandas для пользователей
+
+### Decision Trees для Python
+- **Ссылка:** https://scikit-learn.org/stable/modules/tree.html
+- **Тематика:** Модуль DT и RF для ML на Python
+- **Платформа:** Scikit
+- **Язык:** английский
+- **Комментарий:** Статья про деревья решений, ансамбли, градиентный бустинг и случайный лес
+
+### Блокнот по линейной регрессии
+- **Ссылка:** https://colab.research.google.com/drive/1iVpPXn_qp2J03KMBP4GkdzAbti9NRSix#scrollTo=HKtnPkvbRsMG
+- **Тематика:** Линейная регрессия
+- **Платформа:** Google Colab
+- **Язык:** русский
+- **Комментарий:** Блокнот, разбиравшийся с преподавателем на парах
+
 # Матан
 
 Курс препода с примерным билетом, задачами и вопросами на КР и экзамен: [Курс от препода на elearn](https://elearn.urfu.ru/course/view.php?id=8861)
