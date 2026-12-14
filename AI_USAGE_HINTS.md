@@ -14,6 +14,7 @@ Codex или Claude Code (нужно подтверждение номера т�
 - OpenClaw
 - LMstudio
 ## Заметки
+- [Arena AI (топ моделей там конечно нет, но есть хорошие, в т.ч. claude и chatgpt, а также режим агента)](https://arena.ai/agent)
 - [Render, фри хост сайтов (только VPN, вход на сайт тоже через VPN)](https://render.com)
 - [Подбор локалки по железу](https://github.com/AlexsJones/llmfit)
 - [Репо с кучей разных API (не нейронки, просто утилиты)](https://github.com/public-apis/public-apis)
